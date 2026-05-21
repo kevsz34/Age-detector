@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Exercicios</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Verificador de Idade</h1></header>
+
+    <main>
+        <article id="mainArtc">
+            <section>
+
+                <form action="">
+                  <label for="number">Ano de nascimento:</label>
+                  <input type="number" name="nascimento" id="inputAno" required>
+                  <p>Sexo:</p>
+
+                  <div>
+                    <input type="radio" id="inputMasc" name="genero" value="masculino" required>
+                    <label for="">Masculino</label>
+                    <input type="radio" id="inputFem" name="genero" value="feminino" required>
+                    <label for="">Feminino</label>
+                </div>
+
+                  <button type="button" onclick="verificar()">verificar</button>
+                </form>
+
+            </section>
+            
+            <section id="idadeImg">
+                <p id="idade">Preencha os dados acima para ver o resultado!</p>
+                <img src="" alt="">
+            </section>
+        </article>
+    </main>
+
+    <footer>© CursoemVideo</footer>
+    <script src="script.js"></script>
+</body>
+</html>
